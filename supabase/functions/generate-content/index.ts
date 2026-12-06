@@ -10,11 +10,14 @@ serve(async (req) => {
   if (req.method === "OPTIONS") {
     return new Response(null, { headers: corsHeaders });
   }
+  // Admin-only lock (2026-12-06, Zel): only a signed-in admin may run this function.
+  const __denied = await requireAdmin(req);
+  if (__denied) return __denied;
 
   try {
     const LOVABLE_API_KEY = Deno.env.get("OPENAI_API_KEY");
     if (!LOVABLE_API_KEY) {
-      throw new Error("LOVABLE_API_KEY is not configured");
+      throw new Error("OPENAI_API_KEY is not configured");
     }
 
     const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
@@ -47,7 +50,7 @@ serve(async (req) => {
     }
 
     const masterPrompt = settings?.master_content_prompt || "";
-    const siteName = settings?.site_name || "Dr. Romulus MBA";
+    const siteName = settings?.site_name || "DrRomulusMBA";
 
     let systemPrompt = "";
     let userPrompt = "";
@@ -57,7 +60,7 @@ serve(async (req) => {
 ${masterPrompt}
 
 Generate FAQ content that demonstrates E-E-A-T (Experience, Expertise, Authoritativeness, Trustworthiness).
-Each FAQ should be actionable, educational, and aligned with the coaching/consulting brand voice.
+Each FAQ should be actionable, educational, and aligned with the Revenue Architecture brand voice.
 Answers should be comprehensive (150-300 words) and include practical advice.`;
 
       userPrompt = `Generate ${count} FAQs for the topic: "${topic.name}"
@@ -110,7 +113,7 @@ Format: [{"question": "...", "slug": "...", "answer": "...", "speakable_answer":
 ${masterPrompt}
 
 Generate blog post content that demonstrates E-E-A-T and is SEO-optimized.
-Each post should be educational, actionable, and aligned with business coaching expertise.
+Each post should be educational, actionable, and aligned with Revenue Architecture: diagnosis and strategy for service-based business owners.
 
 CRITICAL FORMATTING REQUIREMENTS - FOLLOW EXACTLY:
 1. Use proper Markdown headings: ## for main sections, ### for subsections
@@ -291,3 +294,18 @@ Format: [{"title": "...", "excerpt": "...", "content": "## Introduction\\n\\nFir
     });
   }
 });
+
+// ---- Admin-only lock (added 2026-12-06, Zel) ----
+async function requireAdmin(req: Request): Promise<Response | null> {
+  const headers = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type", "Content-Type": "application/json" };
+  const deny = (status: number, msg: string) => new Response(JSON.stringify({ error: msg }), { status, headers });
+  const token = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "").trim();
+  if (!token) return deny(401, "Admin sign-in required");
+  const svc = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+  const { data: userData, error: userErr } = await svc.auth.getUser(token);
+  const user = userData?.user;
+  if (userErr || !user) return deny(401, "Admin sign-in required");
+  const { data: isAdmin, error: roleErr } = await svc.rpc("has_role", { _user_id: user.id, _role: "admin" });
+  if (roleErr || isAdmin !== true) return deny(403, "Admins only");
+  return null;
+}

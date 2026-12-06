@@ -15,6 +15,9 @@ serve(async (req) => {
   if (req.method === 'OPTIONS') {
     return new Response(null, { headers: corsHeaders });
   }
+  // Admin-only lock (2026-12-06, Zel): only a signed-in admin may run this function.
+  const __denied = await requireAdmin(req);
+  if (__denied) return __denied;
 
   try {
     const { contentId, contentType } = await req.json();
@@ -45,7 +48,7 @@ serve(async (req) => {
     const { data: settings } = await supabase.from('content_settings').select('master_content_prompt').single();
     const masterPrompt = settings?.master_content_prompt || '';
 
-    const systemPrompt = `You are an SEO and AEO expert for Dr. Romulus MBA, a business consulting platform.
+    const systemPrompt = `You are an SEO and AEO expert for DrRomulusMBA (drromulusmba.com), the home of Revenue Architecture: diagnosis and strategy for service-based business owners.
 ${masterPrompt}
 
 Generate 4 contextual Q&A pairs based on the article content below. Each Q&A must:
@@ -146,3 +149,18 @@ Generate 4 Q&A pairs. Return JSON:
     );
   }
 });
+
+// ---- Admin-only lock (added 2026-12-06, Zel) ----
+async function requireAdmin(req: Request): Promise<Response | null> {
+  const headers = { "Access-Control-Allow-Origin": "*", "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type", "Content-Type": "application/json" };
+  const deny = (status: number, msg: string) => new Response(JSON.stringify({ error: msg }), { status, headers });
+  const token = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "").trim();
+  if (!token) return deny(401, "Admin sign-in required");
+  const svc = createClient(Deno.env.get("SUPABASE_URL")!, Deno.env.get("SUPABASE_SERVICE_ROLE_KEY")!);
+  const { data: userData, error: userErr } = await svc.auth.getUser(token);
+  const user = userData?.user;
+  if (userErr || !user) return deny(401, "Admin sign-in required");
+  const { data: isAdmin, error: roleErr } = await svc.rpc("has_role", { _user_id: user.id, _role: "admin" });
+  if (roleErr || isAdmin !== true) return deny(403, "Admins only");
+  return null;
+}
