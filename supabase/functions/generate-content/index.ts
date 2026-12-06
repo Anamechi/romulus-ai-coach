@@ -1,6 +1,29 @@
 import { serve } from "https://deno.land/std@0.168.0/http/server.ts";
 import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
 
+// Gemini (OpenAI-compatible endpoint), same pattern as the ANAMECHI functions,
+// with a fallback model if the first is busy. Key: GEMINI_API_KEY. (Zel 2026-12-06)
+const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
+const GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-2.5-flash'];
+async function aiFetch(_url: string, init: { method?: string; headers?: Record<string, string>; body: string }): Promise<Response> {
+  const apiKey = Deno.env.get('GEMINI_API_KEY');
+  if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
+  const base = JSON.parse(init.body);
+  let last: Response | null = null;
+  for (const model of GEMINI_MODELS) {
+    const r = await fetch(GEMINI_URL, {
+      method: 'POST',
+      headers: { 'Authorization': `Bearer ${apiKey}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ ...base, model }),
+    });
+    if (r.ok) return r;
+    last = r;
+    if (![404, 429, 500, 502, 503, 504].includes(r.status)) return r;
+  }
+  return last as Response;
+}
+
+
 const corsHeaders = {
   "Access-Control-Allow-Origin": "*",
   "Access-Control-Allow-Headers": "authorization, x-client-info, apikey, content-type",
@@ -15,9 +38,9 @@ serve(async (req) => {
   if (__denied) return __denied;
 
   try {
-    const LOVABLE_API_KEY = Deno.env.get("OPENAI_API_KEY");
+    const LOVABLE_API_KEY = Deno.env.get("GEMINI_API_KEY");
     if (!LOVABLE_API_KEY) {
-      throw new Error("OPENAI_API_KEY is not configured");
+      throw new Error("GEMINI_API_KEY is not configured");
     }
 
     const supabaseUrl = Deno.env.get("SUPABASE_URL")!;
@@ -161,7 +184,7 @@ Format: [{"title": "...", "excerpt": "...", "content": "## Introduction\\n\\nFir
       throw new Error("Invalid content type. Use 'faq', 'qa_page', or 'blog'");
     }
 
-    const response = await fetch("https://api.openai.com/v1/chat/completions", {
+    const response = await aiFetch(GEMINI_URL, {
       method: "POST",
       headers: {
         Authorization: `Bearer ${LOVABLE_API_KEY}`,

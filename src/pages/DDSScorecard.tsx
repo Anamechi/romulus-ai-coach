@@ -172,7 +172,7 @@ const DDSScorecard = () => {
             <div className="container mx-auto px-6 max-w-lg">
               <div className="text-center mb-10">
                 <p className="text-[hsl(var(--gold))] font-medium tracking-widest uppercase text-sm mb-4">
-                  Free Assessment
+                  Assessment
                 </p>
                 <h1 className="font-display text-3xl md:text-4xl font-bold mb-4">
                   Discover Your DDS Founder Score™

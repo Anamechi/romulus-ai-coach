@@ -70,8 +70,10 @@ Deno.serve(async (req) => {
 
   const accessToken = Deno.env.get("META_CAPI_ACCESS_TOKEN");
   if (!accessToken) {
-    return new Response(JSON.stringify({ error: "CAPI not configured" }), {
-      status: 500,
+    // Not configured yet: skip quietly so every page view does not log a 500.
+    // Browser pixel events still fire. Add META_CAPI_ACCESS_TOKEN to turn server events on.
+    return new Response(JSON.stringify({ skipped: true, reason: "CAPI not configured" }), {
+      status: 202,
       headers: { ...corsHeaders, "Content-Type": "application/json" },
     });
   }

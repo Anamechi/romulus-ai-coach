@@ -233,7 +233,7 @@ async function renderBlogPost(supabase: any, slug: string): Promise<string> {
     <nav>
       <a href="${BASE_URL}/about">About</a>
       <a href="${BASE_URL}/contact">Contact</a>
-      <a href="${BASE_URL}/apply">Apply for Coaching</a>
+      <a href="${BASE_URL}/apply">Apply</a>
     </nav>
   </footer>
 </body>
@@ -603,42 +603,43 @@ async function renderTopic(supabase: any, slug: string): Promise<string> {
 }
 
 function renderStaticPage(path: string): string {
+  const HOME_DESC = "Revenue Architecture: diagnosis and strategy for service-based business owners. Dr. Deanna Romulus helps business owners find the structural gap and install the systems that make revenue predictable.";
   const pages: Record<string, { title: string; description: string }> = {
     "/": {
-      title: "Business Consulting & MBA Coaching",
-      description: "Transform your business with expert MBA coaching and consulting services. Build a structured, credible, and scalable business with Dr. Deanna Romulus.",
+      title: "Revenue Architecture: diagnosis and strategy for service-based business owners",
+      description: HOME_DESC,
     },
     "/about": {
-      title: "About Dr. Deanna Romulus, MBA",
-      description: "Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant helping entrepreneurs build structured, credible, and scalable businesses.",
+      title: "About Dr. Deanna Romulus, EdD, MBA",
+      description: "Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems architect who helps service-based business owners make revenue predictable. Author of Systems Before Scale and creator of the DDS Framework.",
     },
     "/programs": {
       title: "Programs",
-      description: "Explore our MBA coaching and business consulting programs designed to help entrepreneurs build fundable, scalable businesses.",
+      description: "Revenue Architecture: diagnosis and strategy for service-based business owners, from the diagnostic session to system installation.",
     },
     "/blog": {
       title: "Blog",
-      description: "Expert insights on business structure, automation, financial self-efficacy, and sustainable growth strategies.",
+      description: "Insights on Revenue Architecture, business systems, and predictable revenue for service-based business owners.",
     },
     "/faq": {
       title: "FAQ",
-      description: "Frequently asked questions about business coaching, automation, fundability, and working with Dr. Romulus.",
+      description: "Frequently asked questions about Revenue Architecture, business systems, and working with Dr. Deanna.",
     },
     "/qa": {
       title: "Q&A",
-      description: "In-depth answers to common business questions about structure, credibility, automation, and growth.",
+      description: "In-depth answers to common questions from service-based business owners about systems, offers, and predictable revenue.",
     },
     "/topics": {
       title: "Topics",
-      description: "Browse our content by topic: business structure, financial self-efficacy, automation, authority building, and more.",
+      description: "Browse content by topic: business systems, offers, authority building, and predictable revenue.",
     },
     "/contact": {
       title: "Contact",
-      description: "Get in touch with Dr. Romulus for business coaching, consulting, or partnership opportunities.",
+      description: "Get in touch with Dr. Deanna for Revenue Architecture, speaking, or partnership opportunities.",
     },
     "/apply": {
-      title: "Apply for Coaching",
-      description: "Apply to work with Dr. Romulus and transform your business with expert MBA coaching.",
+      title: "Apply",
+      description: "Apply for a Revenue Architecture Session with Dr. Deanna Romulus.",
     },
   };
 
