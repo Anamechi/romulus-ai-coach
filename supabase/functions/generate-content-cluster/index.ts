@@ -5,7 +5,7 @@ import { createClient } from "https://esm.sh/@supabase/supabase-js@2.39.3";
 // Gemini (OpenAI-compatible endpoint), same pattern as the ANAMECHI functions,
 // with a fallback model if the first is busy. Key: GEMINI_API_KEY. (Zel 2026-12-06)
 const GEMINI_URL = 'https://generativelanguage.googleapis.com/v1beta/openai/chat/completions';
-const GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-2.5-flash'];
+const GEMINI_MODELS = ['gemini-3.6-flash', 'gemini-3.5-flash', 'gemini-3.5-flash-lite'];
 async function aiFetch(_url: string, init: { method?: string; headers?: Record<string, string>; body: string }): Promise<Response> {
   const apiKey = Deno.env.get('GEMINI_API_KEY');
   if (!apiKey) throw new Error('GEMINI_API_KEY is not configured');
@@ -183,6 +183,7 @@ TASK FOR THIS ARTICLE (supports the master prompt above; where anything differs,
 - 2 to 5 citations, ONLY from these approved sources: ${ctx.approvedList}. Forbes: staff-written articles only, never Forbes Councils or contributor-network pieces. Never Wikipedia. If you cannot name a real page on an approved source, cite fewer and soften the claim instead.
 - End the content with the one call to action the master prompt describes. Do not write an author section; it is added for you.
 - Name her "Dr. Deanna Romulus" on first mention and "Dr. Deanna" after that. Never write "Dr. Romulus".
+- Never use the word "free" anywhere (her standing rule). Say "the DDS Scorecard", never "the free DDS Scorecard".
 
 ANTI-HALLUCINATION RULES (strict):
 - NEVER fabricate statistics, studies, quotes, or data points
@@ -231,6 +232,13 @@ Return ONLY this JSON shape:
         continue;
       }
       parsed.content = String(parsed.content).replace(/\bDr\.? Romulus\b(?!\s*MBA)/g, 'Dr. Deanna');
+      // Her rule: never "free" in public copy. Strip the giveaway word before an offer noun; the publish gate holds anything left. (Zel 2026-12-06)
+      const stripFree = (t: any) => String(t ?? '').replace(/\bfree\s+(?=(?:DDS\s+)?(?:scorecard|assessment|guide|checklist|call|consultation|course|lesson|community|download|resource|training|webinar|session|audit|template|tool)s?\b)/gi, '');
+      parsed.content = stripFree(parsed.content);
+      parsed.speakable_answer = stripFree(parsed.speakable_answer);
+      parsed.meta_title = stripFree(parsed.meta_title);
+      parsed.meta_description = stripFree(parsed.meta_description);
+      parsed.faqs = (parsed.faqs || []).map((f: any) => ({ ...f, question: stripFree(f?.question), answer: stripFree(f?.answer) }));
       if (!String(parsed.content).includes(AUTHOR_BIO)) {
         parsed.content = String(parsed.content).trimEnd() + `\n\n${AUTHOR_LINE}`;
       }
