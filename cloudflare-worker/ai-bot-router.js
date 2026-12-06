@@ -80,7 +80,7 @@ const STATIC_EXTENSIONS = [
 ];
 
 // Prerender edge function URL
-const PRERENDER_URL = 'https://xxdbmkllubljncwvxkrl.supabase.co/functions/v1/prerender';
+const PRERENDER_URL = 'https://zrokjkfyetixkqhgpfyi.supabase.co/functions/v1/prerender'; // moved off Lovable Cloud 2026-12-06 (Zel)
 
 /**
  * Enforce canonical domain: redirect www → non-www with 301

@@ -109,7 +109,7 @@ View logs in Cloudflare Dashboard:
 
 ### Prerender returning errors
 - Check Supabase edge function is deployed
-- Verify `PRERENDER_URL` in worker matches your Supabase project
+- Verify `PRERENDER_URL` in worker matches your Supabase project (zrokjkfyetixkqhgpfyi since 2026-12-06)
 - Check Supabase function logs for errors
 
 ### Content not appearing

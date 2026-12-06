@@ -23,7 +23,9 @@ const CLUSTER_STRUCTURE = [
 
 const MAX_ATTEMPTS = 3;
 const MIN_CONTENT_CHARS = 2000; // same floor as the publish gate
-const AUTHOR_LINE = 'Written by Dr. Deanna Romulus, EdD, MBA.';
+// Author / EEAT block, wording approved by Dr. Deanna 2026-12-06. First mention "Dr. Deanna Romulus", "Dr. Deanna" after; never "Dr. Romulus".
+const AUTHOR_BIO = 'Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems architect who helps service-based business owners make revenue predictable. She is a certified AI consultant, has taught business at the college level for more than a decade, and is the author of Systems Before Scale™ and the creator of the DDS Framework™.';
+const AUTHOR_LINE = `## About the author\n\n${AUTHOR_BIO}`;
 
 type Ctx = { clusterId: string; clusterTopic: string; targetAudience: string; primaryKeyword: string; language: string; masterPrompt: string; approvedList: string; existingTitles: string[] };
 type Assignment = { question: string; angle: string };
@@ -156,7 +158,8 @@ TASK FOR THIS ARTICLE (supports the master prompt above; where anything differs,
 - Length: ${length}
 - 3 to 5 FAQ items about THIS article's question only, each answer 60 to 100 words, none repeating another article's question
 - 2 to 5 citations, ONLY from these approved sources: ${ctx.approvedList}. Forbes: staff-written articles only, never Forbes Councils or contributor-network pieces. Never Wikipedia. If you cannot name a real page on an approved source, cite fewer and soften the claim instead.
-- End the content with the one call to action the master prompt describes, then this exact last line: "${AUTHOR_LINE}"
+- End the content with the one call to action the master prompt describes. Do not write an author section; it is added for you.
+- Name her "Dr. Deanna Romulus" on first mention and "Dr. Deanna" after that. Never write "Dr. Romulus".
 
 ANTI-HALLUCINATION RULES (strict):
 - NEVER fabricate statistics, studies, quotes, or data points
@@ -172,7 +175,7 @@ Return ONLY this JSON shape:
 {
   "title": "H1 (max 70 chars), different from every other article title",
   "slug": "url-friendly-slug",
-  "content": "Markdown article, ${length}, ## question headings, answer first, ending with the call to action and then the author line.",
+  "content": "Markdown article, ${length}, ## question headings, answer first, ending with the call to action.",
   "speakable_answer": "40 to 60 word plain-English answer",
   "meta_title": "SEO title under 60 chars",
   "meta_description": "SEO description under 160 chars",
@@ -204,7 +207,8 @@ Return ONLY this JSON shape:
         console.error(`[${stage} #${idx + 1}] attempt ${attempt}: ${lastErr}`);
         continue;
       }
-      if (!String(parsed.content).includes(AUTHOR_LINE)) {
+      parsed.content = String(parsed.content).replace(/\bDr\.? Romulus\b(?!\s*MBA)/g, 'Dr. Deanna');
+      if (!String(parsed.content).includes(AUTHOR_BIO)) {
         parsed.content = String(parsed.content).trimEnd() + `\n\n${AUTHOR_LINE}`;
       }
       return parsed;
