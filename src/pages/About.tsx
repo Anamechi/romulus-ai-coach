@@ -104,7 +104,7 @@ export default function About() {
     <Layout>
       <SEOHead
         title="About Dr. Deanna Romulus, EdD, MBA | Business Strategist & Educator"
-        description="Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant helping entrepreneurs build structured, credible, and scalable businesses."
+        description="Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems architect for service-based business owners who want revenue they can predict."
         canonicalUrl="/about"
         ogType="website"
         author="Dr. Deanna Romulus"

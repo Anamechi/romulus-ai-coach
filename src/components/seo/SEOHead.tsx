@@ -33,7 +33,8 @@ export function SEOHead({
   noindex = false,
   children,
 }: SEOHeadProps) {
-  const fullTitle = title.includes(SITE_NAME) ? title : `${title} | ${SITE_NAME}`;
+  // A title that already carries a brand suffix ("... | Dr. Romulus MBA") is used as is, never double-branded.
+  const fullTitle = title.includes(SITE_NAME) || title.includes('Dr. Romulus') ? title : `${title} | ${SITE_NAME}`;
   const fullCanonicalUrl = canonicalUrl 
     ? canonicalUrl.startsWith('http') ? canonicalUrl : `${BASE_URL}${canonicalUrl}`
     : undefined;

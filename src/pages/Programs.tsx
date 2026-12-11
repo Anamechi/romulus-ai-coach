@@ -39,7 +39,7 @@ export default function Programs() {
     <Layout>
       <SEOHead
         title="How I Work | Dr. Romulus MBA"
-        description="Strategic guidance for entrepreneurs ready to build businesses that are structured, credible, and scalable. Discover if we are the right fit."
+        description="Every engagement starts with diagnosis. See how Dr. Deanna Romulus works with service-based business owners to make revenue predictable."
         canonicalUrl="/programs"
         ogType="website"
       />
@@ -63,7 +63,7 @@ export default function Programs() {
               <span className="text-gradient-gold">Then Action</span>
             </h1>
             <p className="font-body text-lg md:text-xl text-cream/70 max-w-2xl mx-auto">
-              Most entrepreneurs do not have a motivation problem. They have a clarity problem. 
+              Most business owners do not have a motivation problem. They have a clarity problem. 
               The right guidance starts with understanding what is actually broken.
             </p>
           </div>
