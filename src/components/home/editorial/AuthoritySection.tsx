@@ -1,4 +1,4 @@
-import aboutImage from "@/assets/dr-romulus-hero.png";
+import aboutImage from "@/assets/dr-deanna-navy-desk.webp";
 
 export const AuthoritySection = () => {
   return (
@@ -39,7 +39,9 @@ export const AuthoritySection = () => {
           <div>
             <img
               src={aboutImage}
-              alt="Dr. Deanna Romulus, business strategist"
+              alt="Dr. Deanna Romulus, EdD, MBA, at her desk"
+              width={1500}
+              height={2000}
               className="w-full h-auto object-cover"
               loading="lazy"
             />
