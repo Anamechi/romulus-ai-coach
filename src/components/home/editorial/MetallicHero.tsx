@@ -4,6 +4,8 @@ import "./MetallicHero.css";
 
 const BOOK_URL = "https://drromulusmba.com/book";
 const RAS_PATH = "/revenue-architecture-session";
+// Her real book (transparent 3D render of the published cover). Never a drawn or generated book.
+const BOOK_IMG = "/hero/systems-before-scale-book.webp";
 
 export const MetallicHero = () => {
   const [pre, setPre] = useState(true);
@@ -98,12 +100,21 @@ export const MetallicHero = () => {
             <div className="ctas">
               <Link className="mh-btn main" to={RAS_PATH}>Book the Revenue Architecture Session</Link>
             </div>
+            <a className="mh-book-m" href={BOOK_URL}>
+              <img src={BOOK_IMG} alt="" width={494} height={640} loading="eager" />
+              <span>Get the book: <em>Systems Before Scale&trade;</em></span>
+            </a>
           </div>
           <div className="mh-side r" ref={sr}>
-            <p>Business strategist, author of Systems Before Scale&trade;, creator of the DDS Framework&trade;.</p>
-            <div className="ctas">
-              <a className="mh-btn line" href={BOOK_URL}>Get the book</a>
+            <div className="mh-r-text">
+              <p>Business strategist, author of Systems Before Scale&trade;, creator of the DDS Framework&trade;.</p>
+              <div className="ctas">
+                <a className="mh-btn line" href={BOOK_URL}>Get the book</a>
+              </div>
             </div>
+            <a className="mh-book" href={BOOK_URL} aria-label="Get the book: Systems Before Scale">
+              <img src={BOOK_IMG} alt="Systems Before Scale book by Dr. Deanna Romulus" width={494} height={640} loading="eager" />
+            </a>
           </div>
           <div className="mh-grain" />
         </div>
