@@ -1,5 +1,5 @@
 import { ChevronRight } from "lucide-react";
-import drRomulus from "@/assets/dr-romulus.jpeg";
+import drRomulus from "@/assets/dr-deanna-dds-round-2026.webp";
 
 const STAGES = [
   { label: "Awareness", desc: "Recognize what's broken in your revenue model" },

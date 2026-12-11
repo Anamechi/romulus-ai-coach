@@ -3,7 +3,7 @@ import { Button } from "@/components/ui/button";
 import { Link } from "react-router-dom";
 import { ArrowRight, Building, CheckCircle, GraduationCap, Heart, Lightbulb, Target, Users } from "lucide-react";
 import { ChecklistCTA } from "@/components/content/ChecklistCTA";
-import drRomulusPhoto from "@/assets/dr-romulus-about-hero.png";
+import drRomulusPhoto from "@/assets/dr-deanna-about-2026.webp";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { PersonSchema, BreadcrumbSchema } from "@/components/seo/StructuredData";
 
@@ -168,10 +168,12 @@ export default function About() {
 
                 <img 
                   src={drRomulusPhoto} 
-                  alt="Dr. Deanna Romulus, MBA - Visionary Strategist and Empowerment Architect"
+                  alt="Dr. Deanna Romulus, EdD, MBA"
                   loading="eager"
                   decoding="sync"
-                  className="absolute inset-x-0 bottom-0 mx-auto h-[95%] w-auto object-contain [filter:drop-shadow(0_20px_30px_rgb(0_0_0/0.25))]"
+                  width={1122}
+                  height={1402}
+                  className="absolute inset-0 h-full w-full object-cover object-top"
                 />
               </div>
               
