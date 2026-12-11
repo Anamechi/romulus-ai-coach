@@ -138,9 +138,11 @@ export default function About() {
               </p>
               
               <p className="font-body text-lg text-muted-foreground mb-6 leading-relaxed">
-                Dr. Romulus helps entrepreneurs see what is actually happening in their 
-                businesses, not just what they think is happening. That clarity is the 
-                foundation for every meaningful change.
+                Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems architect
+                for service-based business owners who want revenue they can predict. She is a
+                certified AI consultant, has taught business at the college level for more than
+                a decade, and is the author of Systems Before Scale&trade; and the creator of the
+                DDS Framework&trade;.
               </p>
               
               <p className="font-body text-muted-foreground mb-8 leading-relaxed">
