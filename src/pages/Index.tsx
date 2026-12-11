@@ -40,7 +40,7 @@ const homepageSchema = {
       "description": "Dr. Deanna Romulus works with service-based business owners to build fundable, automated revenue systems that generate predictable income.",
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "EdD" },
-        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MBA (Finance)" }
+        { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MBA" }
       ],
       "knowsAbout": [
         "Business systems strategy",
