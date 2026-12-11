@@ -7,7 +7,7 @@ import aiConsultantBadge from "@/assets/ai-consultant-badge.png.asset.json";
 const footerLinks = {
   company: [
     { label: "About", href: "/about" },
-    { label: "How I Help", href: "/programs" },
+    { label: "How I Work", href: "/programs" },
     { label: "Insights", href: "/blog" },
     { label: "Contact", href: "/contact" },
   ],

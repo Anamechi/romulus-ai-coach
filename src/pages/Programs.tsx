@@ -23,7 +23,7 @@ const approaches = [
     title: "Business Foundation",
     whoFor: "For service-based business owners ready to scale but lacking structure",
     problem: "Your business is not set up to access capital or partnerships",
-    outcome: "Create a credible, fundable business structure that opens doors",
+    outcome: "Create a credible business structure that opens doors",
   },
   {
     icon: Users,
@@ -38,7 +38,7 @@ export default function Programs() {
   return (
     <Layout>
       <SEOHead
-        title="How I Help | Dr. Romulus MBA"
+        title="How I Work | Dr. Romulus MBA"
         description="Strategic guidance for entrepreneurs ready to build businesses that are structured, credible, and scalable. Discover if we are the right fit."
         canonicalUrl="/programs"
         ogType="website"
@@ -56,7 +56,7 @@ export default function Programs() {
         <div className="container mx-auto px-4 relative z-10">
           <div className="max-w-3xl mx-auto text-center">
             <span className="inline-block px-4 py-2 rounded-full bg-cream/10 text-gold font-body text-sm font-medium mb-6">
-              How I Help
+              How I Work
             </span>
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-bold text-cream mb-6">
               Clarity First,{" "}

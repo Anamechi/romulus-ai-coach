@@ -16,7 +16,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 const navLinks = [
   { href: "/", label: "Home" },
   { href: "/about", label: "About" },
-  { href: "/programs", label: "How I Help" },
+  { href: "/programs", label: "How I Work" },
   { href: "/blog", label: "Insights" },
   { href: "/contact", label: "Contact" },
 ];

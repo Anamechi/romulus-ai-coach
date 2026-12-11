@@ -103,7 +103,7 @@ export default function About() {
   return (
     <Layout>
       <SEOHead
-        title="About Dr. Deanna Romulus, MBA | Business Strategist & Educator"
+        title="About Dr. Deanna Romulus, EdD, MBA | Business Strategist & Educator"
         description="Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant helping entrepreneurs build structured, credible, and scalable businesses."
         canonicalUrl="/about"
         ogType="website"
@@ -122,7 +122,7 @@ export default function About() {
             {/* Content */}
             <div>
               <span className="inline-block px-4 py-2 rounded-full bg-gold/10 text-gold font-body text-sm font-medium mb-6">
-                About Dr. Romulus
+                About Dr. Deanna
               </span>
               
               <h1 className="font-display text-4xl md:text-5xl font-bold text-foreground mb-6">
@@ -134,7 +134,7 @@ export default function About() {
               </h1>
               
               <p className="font-body text-xl text-gold font-medium mb-6">
-                Visionary Strategist & Empowerment Architect
+                Business Strategist and Systems Architect
               </p>
               
               <p className="font-body text-lg text-muted-foreground mb-6 leading-relaxed">

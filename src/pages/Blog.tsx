@@ -18,7 +18,7 @@ const posts = [
   {
     slug: "fundability-score-guide",
     title: "The Complete Guide to Business Fundability in 2024",
-    excerpt: "Learn how to build a fundable business that banks actually want to work with.",
+    excerpt: "Learn how to build a business structure that banks actually want to work with.",
     category: "Fundability",
     readTime: "12 min read",
     author: "Dr. Romulus",
