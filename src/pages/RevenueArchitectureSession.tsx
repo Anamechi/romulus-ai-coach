@@ -27,10 +27,10 @@ const BlueprintIllustration = () => (
     {/* Grid background */}
     <defs>
       <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
-        <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#C9A84C" strokeOpacity="0.12" strokeWidth="0.5" />
+        <path d="M 24 0 L 0 0 0 24" fill="none" stroke="#E6B840" strokeOpacity="0.12" strokeWidth="0.5" />
       </pattern>
       <pattern id="gridMajor" width="120" height="120" patternUnits="userSpaceOnUse">
-        <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#C9A84C" strokeOpacity="0.22" strokeWidth="0.75" />
+        <path d="M 120 0 L 0 0 0 120" fill="none" stroke="#E6B840" strokeOpacity="0.22" strokeWidth="0.75" />
       </pattern>
     </defs>
     <rect width="600" height="480" fill="#1A1A2E" />
@@ -44,16 +44,16 @@ const BlueprintIllustration = () => (
       [16, 464],
       [584, 464],
     ].map(([x, y], i) => (
-      <g key={i} stroke="#C9A84C" strokeWidth="1" fill="none">
+      <g key={i} stroke="#E6B840" strokeWidth="1" fill="none">
         <line x1={x - 8} y1={y} x2={x + 8} y2={y} />
         <line x1={x} y1={y - 8} x2={x} y2={y + 8} />
       </g>
     ))}
 
     {/* Title block */}
-    <g fontFamily="Georgia, serif" fill="#C9A84C">
+    <g fontFamily="Georgia, serif" fill="#E6B840">
       <text x="40" y="56" fontSize="10" letterSpacing="3">DDS FRAMEWORK™ — SHEET 01</text>
-      <line x1="40" y1="66" x2="200" y2="66" stroke="#C9A84C" strokeWidth="0.75" />
+      <line x1="40" y1="66" x2="200" y2="66" stroke="#E6B840" strokeWidth="0.75" />
     </g>
 
     {/* Three phase modules */}
@@ -70,7 +70,7 @@ const BlueprintIllustration = () => (
           width={130}
           height={130}
           fill="none"
-          stroke="#C9A84C"
+          stroke="#E6B840"
           strokeWidth="1.25"
         />
         {/* Inner detail */}
@@ -80,7 +80,7 @@ const BlueprintIllustration = () => (
           width={106}
           height={106}
           fill="none"
-          stroke="#C9A84C"
+          stroke="#E6B840"
           strokeOpacity="0.45"
           strokeWidth="0.6"
           strokeDasharray="2 3"
@@ -91,7 +91,7 @@ const BlueprintIllustration = () => (
           y={258}
           fontFamily="Georgia, serif"
           fontSize="56"
-          fill="#C9A84C"
+          fill="#E6B840"
           textAnchor="middle"
         >
           {m.label.charAt(0)}
@@ -103,7 +103,7 @@ const BlueprintIllustration = () => (
           fontFamily="Georgia, serif"
           fontSize="9"
           letterSpacing="2"
-          fill="#C9A84C"
+          fill="#E6B840"
           textAnchor="middle"
         >
           PHASE {m.num}
@@ -121,9 +121,9 @@ const BlueprintIllustration = () => (
           {m.label}
         </text>
         {/* Dimension marks */}
-        <line x1={m.x} y1={355} x2={m.x + 130} y2={355} stroke="#C9A84C" strokeOpacity="0.5" strokeWidth="0.5" />
-        <line x1={m.x} y1={350} x2={m.x} y2={360} stroke="#C9A84C" strokeOpacity="0.5" strokeWidth="0.5" />
-        <line x1={m.x + 130} y1={350} x2={m.x + 130} y2={360} stroke="#C9A84C" strokeOpacity="0.5" strokeWidth="0.5" />
+        <line x1={m.x} y1={355} x2={m.x + 130} y2={355} stroke="#E6B840" strokeOpacity="0.5" strokeWidth="0.5" />
+        <line x1={m.x} y1={350} x2={m.x} y2={360} stroke="#E6B840" strokeOpacity="0.5" strokeWidth="0.5" />
+        <line x1={m.x + 130} y1={350} x2={m.x + 130} y2={360} stroke="#E6B840" strokeOpacity="0.5" strokeWidth="0.5" />
       </g>
     ))}
 
@@ -132,23 +132,23 @@ const BlueprintIllustration = () => (
       [190, 365],
       [365, 365],
     ].map(([x], i) => (
-      <g key={i} stroke="#C9A84C" strokeWidth="1" fill="none">
+      <g key={i} stroke="#E6B840" strokeWidth="1" fill="none">
         <line x1={x} y1={245} x2={x + 45} y2={245} />
         <polyline points={`${x + 38},239 ${x + 45},245 ${x + 38},251`} />
       </g>
     ))}
 
     {/* Footer scale bar */}
-    <g stroke="#C9A84C" strokeWidth="0.75" fill="none">
+    <g stroke="#E6B840" strokeWidth="0.75" fill="none">
       <line x1="40" y1="430" x2="160" y2="430" />
       <line x1="40" y1="425" x2="40" y2="435" />
       <line x1="100" y1="427" x2="100" y2="433" />
       <line x1="160" y1="425" x2="160" y2="435" />
     </g>
-    <text x="40" y="450" fontFamily="Georgia, serif" fontSize="9" letterSpacing="2" fill="#C9A84C">
+    <text x="40" y="450" fontFamily="Georgia, serif" fontSize="9" letterSpacing="2" fill="#E6B840">
       SEQUENTIAL · NON-SKIPPABLE
     </text>
-    <text x="560" y="450" fontFamily="Georgia, serif" fontSize="9" letterSpacing="2" fill="#C9A84C" textAnchor="end">
+    <text x="560" y="450" fontFamily="Georgia, serif" fontSize="9" letterSpacing="2" fill="#E6B840" textAnchor="end">
       DR. DEANNA ROMULUS, MBA
     </text>
   </svg>
@@ -200,7 +200,7 @@ const RevenueArchitectureSession = () => {
           className="absolute inset-0 opacity-[0.08]"
           style={{
             backgroundImage:
-              "linear-gradient(#C9A84C 1px, transparent 1px), linear-gradient(90deg, #C9A84C 1px, transparent 1px)",
+              "linear-gradient(#E6B840 1px, transparent 1px), linear-gradient(90deg, #E6B840 1px, transparent 1px)",
             backgroundSize: "48px 48px",
           }}
           aria-hidden="true"
@@ -211,7 +211,7 @@ const RevenueArchitectureSession = () => {
               <p
                 className="uppercase mb-6"
                 style={{
-                  color: "#C9A84C",
+                  color: "#E6B840",
                   fontFamily: "Georgia, serif",
                   letterSpacing: "0.3em",
                   fontSize: "0.75rem",
@@ -229,7 +229,7 @@ const RevenueArchitectureSession = () => {
                 }}
               >
                 Install the authority and revenue infrastructure your business actually needs
-                <span style={{ color: "#C9A84C" }}>.</span>
+                <span style={{ color: "#E6B840" }}>.</span>
               </h1>
               <p
                 className="mb-10 leading-relaxed"
@@ -248,8 +248,8 @@ const RevenueArchitectureSession = () => {
               <Button
                 size="xl"
                 onClick={scrollToBooking}
-                style={{ backgroundColor: "#C9A84C", color: "#1A1A2E", border: "2px solid #C9A84C" }}
-                className="hover:!bg-transparent hover:!text-[#C9A84C]"
+                style={{ backgroundColor: "#E6B840", color: "#1A1A2E", border: "2px solid #E6B840" }}
+                className="hover:!bg-transparent hover:!text-[#E6B840]"
               >
                 Book Your Blueprint Session
                 <ArrowRight className="w-5 h-5 ml-1" />
@@ -291,7 +291,7 @@ const RevenueArchitectureSession = () => {
           className="absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage:
-              "linear-gradient(#C9A84C 1px, transparent 1px), linear-gradient(90deg, #C9A84C 1px, transparent 1px)",
+              "linear-gradient(#E6B840 1px, transparent 1px), linear-gradient(90deg, #E6B840 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
           aria-hidden="true"
@@ -301,7 +301,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -318,7 +318,7 @@ const RevenueArchitectureSession = () => {
               }}
             >
               If your revenue swings and you cannot say why
-              <span style={{ color: "#C9A84C" }}>.</span>
+              <span style={{ color: "#E6B840" }}>.</span>
             </h2>
           </div>
           <div
@@ -373,9 +373,9 @@ const RevenueArchitectureSession = () => {
                 <li
                   key={item}
                   className="flex gap-4 p-5 border-l-2"
-                  style={{ borderColor: "#C9A84C", color: "#1A1A2E", backgroundColor: "white" }}
+                  style={{ borderColor: "#E6B840", color: "#1A1A2E", backgroundColor: "white" }}
                 >
-                  <span style={{ color: "#C9A84C", letterSpacing: "0.15em", fontSize: "0.8rem" }}>—</span>
+                  <span style={{ color: "#E6B840", letterSpacing: "0.15em", fontSize: "0.8rem" }}>—</span>
                   <span className="text-base lg:text-lg">{item}</span>
                 </li>
               ))}
@@ -408,7 +408,7 @@ const RevenueArchitectureSession = () => {
           className="absolute inset-0 opacity-[0.06]"
           style={{
             backgroundImage:
-              "linear-gradient(#C9A84C 1px, transparent 1px), linear-gradient(90deg, #C9A84C 1px, transparent 1px)",
+              "linear-gradient(#E6B840 1px, transparent 1px), linear-gradient(90deg, #E6B840 1px, transparent 1px)",
             backgroundSize: "32px 32px",
           }}
           aria-hidden="true"
@@ -418,7 +418,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -434,8 +434,8 @@ const RevenueArchitectureSession = () => {
                 fontSize: "clamp(2.25rem, 4.5vw, 3.5rem)",
               }}
             >
-              The DDS Framework<span style={{ color: "#C9A84C" }}>™</span>
-              <span style={{ color: "#C9A84C" }}>.</span>
+              The DDS Framework<span style={{ color: "#E6B840" }}>™</span>
+              <span style={{ color: "#E6B840" }}>.</span>
             </h2>
             <p
               className="text-lg"
@@ -466,13 +466,13 @@ const RevenueArchitectureSession = () => {
               <div
                 key={idx}
                 className="p-8 lg:p-10 text-center relative"
-                style={{ border: "1px solid #C9A84C" }}
+                style={{ border: "1px solid #E6B840" }}
               >
                 <div
                   className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 text-xs uppercase"
                   style={{
                     backgroundColor: "#1A1A2E",
-                    color: "#C9A84C",
+                    color: "#E6B840",
                     fontFamily: "Georgia, serif",
                     letterSpacing: "0.3em",
                   }}
@@ -482,7 +482,7 @@ const RevenueArchitectureSession = () => {
                 <div
                   className="mb-4 mx-auto leading-none"
                   style={{
-                    color: "#C9A84C",
+                    color: "#E6B840",
                     fontFamily: "Georgia, serif",
                     fontSize: "4.5rem",
                   }}
@@ -514,7 +514,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="italic leading-relaxed mb-4"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 fontSize: "clamp(1.125rem, 1.75vw, 1.375rem)",
               }}
@@ -543,7 +543,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -559,7 +559,7 @@ const RevenueArchitectureSession = () => {
                 fontSize: "clamp(2rem, 4vw, 3rem)",
               }}
             >
-              Four deliverables. One working diagnostic<span style={{ color: "#C9A84C" }}>.</span>
+              Four deliverables. One working diagnostic<span style={{ color: "#E6B840" }}>.</span>
             </h2>
           </div>
 
@@ -591,13 +591,13 @@ const RevenueArchitectureSession = () => {
                 className="p-8 lg:p-10 relative"
                 style={{
                   backgroundColor: "#F5F5F0",
-                  borderTop: "4px solid #C9A84C",
+                  borderTop: "4px solid #E6B840",
                 }}
               >
                 <p
                   className="uppercase mb-4"
                   style={{
-                    color: "#C9A84C",
+                    color: "#E6B840",
                     fontFamily: "Georgia, serif",
                     letterSpacing: "0.3em",
                     fontSize: "0.7rem",
@@ -638,7 +638,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -654,7 +654,7 @@ const RevenueArchitectureSession = () => {
                 fontSize: "clamp(2rem, 4vw, 3rem)",
               }}
             >
-              $3,500, anchored to strategist-grade pricing<span style={{ color: "#C9A84C" }}>.</span>
+              $3,500, anchored to strategist-grade pricing<span style={{ color: "#E6B840" }}>.</span>
             </h2>
           </div>
 
@@ -695,13 +695,13 @@ const RevenueArchitectureSession = () => {
               className="p-8 lg:p-10 relative"
               style={{
                 backgroundColor: "#1A1A2E",
-                border: "2px solid #C9A84C",
+                border: "2px solid #E6B840",
               }}
             >
               <p
                 className="uppercase mb-6"
                 style={{
-                  color: "#C9A84C",
+                  color: "#E6B840",
                   fontFamily: "Georgia, serif",
                   letterSpacing: "0.25em",
                   fontSize: "0.7rem",
@@ -717,7 +717,7 @@ const RevenueArchitectureSession = () => {
                   "Credits in full toward Phase 2 build if you proceed within 60 days",
                 ].map((line) => (
                   <li key={line} className="flex gap-3 leading-relaxed">
-                    <span style={{ color: "#C9A84C" }}>—</span>
+                    <span style={{ color: "#E6B840" }}>—</span>
                     <span>{line}</span>
                   </li>
                 ))}
@@ -753,7 +753,7 @@ const RevenueArchitectureSession = () => {
                 fontSize: "clamp(2rem, 4vw, 3rem)",
               }}
             >
-              Who this is for<span style={{ color: "#C9A84C" }}>.</span>
+              Who this is for<span style={{ color: "#E6B840" }}>.</span>
             </h2>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
               {[
@@ -767,13 +767,13 @@ const RevenueArchitectureSession = () => {
                   key={item}
                   className="p-4 flex gap-3"
                   style={{
-                    borderLeft: "2px solid #C9A84C",
+                    borderLeft: "2px solid #E6B840",
                     backgroundColor: "#F5F5F0",
                     fontFamily: "Georgia, serif",
                     color: "#1A1A2E",
                   }}
                 >
-                  <span style={{ color: "#C9A84C" }}>—</span>
+                  <span style={{ color: "#E6B840" }}>—</span>
                   <span>{item}</span>
                 </div>
               ))}
@@ -799,7 +799,7 @@ const RevenueArchitectureSession = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -815,7 +815,7 @@ const RevenueArchitectureSession = () => {
                 fontSize: "clamp(2rem, 4vw, 3rem)",
               }}
             >
-              From booking to Blueprint in 2 weeks<span style={{ color: "#C9A84C" }}>.</span>
+              From booking to Blueprint in 2 weeks<span style={{ color: "#E6B840" }}>.</span>
             </h2>
           </div>
 
@@ -855,8 +855,8 @@ const RevenueArchitectureSession = () => {
                   className="absolute -left-[1.4rem] top-0 w-14 h-14 flex items-center justify-center"
                   style={{
                     backgroundColor: "white",
-                    border: "1px solid #C9A84C",
-                    color: "#C9A84C",
+                    border: "1px solid #E6B840",
+                    color: "#E6B840",
                     fontFamily: "Georgia, serif",
                     fontSize: "1.125rem",
                     letterSpacing: "0.1em",
@@ -893,7 +893,7 @@ const RevenueArchitectureSession = () => {
       </section>
 
       {/* FINAL CTA REINFORCEMENT */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: "#C9A84C" }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: "#E6B840" }}>
         <div
           className="absolute inset-0 opacity-[0.12]"
           style={{
@@ -928,7 +928,7 @@ const RevenueArchitectureSession = () => {
           <Button
             size="xl"
             onClick={scrollToBooking}
-            style={{ backgroundColor: "#1A1A2E", color: "#C9A84C", border: "2px solid #1A1A2E" }}
+            style={{ backgroundColor: "#1A1A2E", color: "#E6B840", border: "2px solid #1A1A2E" }}
             className="hover:!bg-transparent hover:!text-[#1A1A2E]"
           >
             Book Your Blueprint Session

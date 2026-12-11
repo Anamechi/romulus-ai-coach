@@ -9,7 +9,8 @@
      #1A1A2E navy primary       240 28% 14%
      #0F0F1F navy deep (footer) 240 35% 9%
      #2A2A40 navy body text     240 21% 21%
-     #C9A84C gold accent        43 55% 54%
+     #E6B840 gold (Metallic leaf, 2026-12-11) 43 77% 58%
+     #86600E gold ink on cream  41 81% 29%
      #F5F5F0 cream bg           60 17% 95%
      #F9F9F6 cream alt          60 23% 97%
      #FFFFFF white              0 0% 100%
@@ -28,7 +29,9 @@
     --brand-navy: 240 28% 14%;
     --brand-navy-deep: 240 35% 9%;
     --brand-navy-body: 240 21% 21%;
-    --brand-gold: 43 55% 54%;
+    --brand-gold: 43 77% 58%;
+    --brand-gold-ink: 41 81% 29%;
+    --gold-fill: linear-gradient(120deg, #F6E08F 0%, #E6B840 34%, #B8862B 64%, #F2D36B 100%);
     --brand-cream: 60 17% 95%;
     --brand-cream-alt: 60 23% 97%;
     --brand-white: 0 0% 100%;
@@ -81,7 +84,7 @@
 
     /* Gradients — recolored to brand (no new effects introduced) */
     --gradient-hero: linear-gradient(135deg, hsl(var(--brand-navy-deep)) 0%, hsl(var(--brand-navy)) 50%, hsl(var(--brand-navy-deep)) 100%);
-    --gradient-gold: linear-gradient(135deg, hsl(var(--brand-gold)) 0%, hsl(var(--brand-gold)) 100%);
+    --gradient-gold: var(--gold-fill);
     --gradient-card: linear-gradient(180deg, hsl(var(--brand-white)) 0%, hsl(var(--brand-cream-alt)) 100%);
     --gradient-subtle: linear-gradient(180deg, hsl(var(--brand-cream)) 0%, hsl(var(--brand-cream-alt)) 100%);
 
@@ -172,6 +175,10 @@
 
   .text-gradient-gold {
     color: hsl(var(--brand-gold));
+    background: var(--gold-fill);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
   }
 
   .bg-hero-gradient {
@@ -260,4 +267,16 @@
   .delay-300 { animation-delay: 300ms; }
   .delay-400 { animation-delay: 400ms; }
   .delay-500 { animation-delay: 500ms; }
+}
+
+/* Metallic leaf gold, 2026-12-11.
+   Gold TEXT on light (cream/white) surfaces uses the darker ink so it stays readable.
+   Inside dark (navy) surfaces it stays bright. Buttons and fills use the gradient. */
+@layer utilities {
+  .text-accent, .text-gold, .eyebrow { color: hsl(var(--brand-gold-ink)); }
+  :is(.dark, .bg-primary, .bg-slate-deep, .bg-slate-medium, .bg-hero-gradient, .bg-sidebar, footer,
+      [style*="#1A1A2E"], [style*="#1a1a2e"], [style*="#0F0F1F"], [style*="#0f0f1f"]) :is(.text-accent, .text-gold, .eyebrow) {
+    color: hsl(var(--brand-gold));
+  }
+  .bg-accent, .bg-gold { background-image: var(--gold-fill); }
 }

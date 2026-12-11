@@ -13,7 +13,7 @@ interface BlueprintGridProps {
  * Parent must be `relative` and content layered with `z-10`.
  */
 export const BlueprintGrid = ({
-  color = "#C9A84C",
+  color = "#E6B840",
   opacity = 0.06,
   size = 48,
 }: BlueprintGridProps) => (
@@ -30,7 +30,7 @@ export const BlueprintGrid = ({
 
 /** Four gold corner registration marks pinned to the section's edges. */
 export const RegistrationMarks = ({
-  color = "#C9A84C",
+  color = "#E6B840",
   inset = 24,
 }: {
   color?: string;

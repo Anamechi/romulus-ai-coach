@@ -33,7 +33,7 @@ export const MethodSection = () => {
           <p
             className="uppercase mb-6"
             style={{
-              color: "#C9A84C",
+              color: "#E6B840",
               letterSpacing: "0.3em",
               fontSize: "0.75rem",
             }}
@@ -49,7 +49,7 @@ export const MethodSection = () => {
               letterSpacing: "-0.005em",
             }}
           >
-            Diagnose<span style={{ color: "#C9A84C" }}>.</span> Design<span style={{ color: "#C9A84C" }}>.</span> Scale<span style={{ color: "#C9A84C" }}>.</span>
+            Diagnose<span style={{ color: "#E6B840" }}>.</span> Design<span style={{ color: "#E6B840" }}>.</span> Scale<span style={{ color: "#E6B840" }}>.</span>
           </h2>
           <p
             className="mt-6 text-lg"
@@ -64,13 +64,13 @@ export const MethodSection = () => {
             <div
               key={step.number}
               className="p-8 lg:p-10 text-center relative"
-              style={{ border: "1px solid #C9A84C" }}
+              style={{ border: "1px solid #E6B840" }}
             >
               <div
                 className="absolute -top-3 left-1/2 -translate-x-1/2 px-3 uppercase"
                 style={{
                   backgroundColor: "#1A1A2E",
-                  color: "#C9A84C",
+                  color: "#E6B840",
                   letterSpacing: "0.3em",
                   fontSize: "0.7rem",
                 }}
@@ -79,7 +79,7 @@ export const MethodSection = () => {
               </div>
               <div
                 className="mb-4 mx-auto leading-none"
-                style={{ color: "#C9A84C", fontSize: "4.5rem" }}
+                style={{ color: "#E6B840", fontSize: "4.5rem" }}
               >
                 {step.letter}
               </div>

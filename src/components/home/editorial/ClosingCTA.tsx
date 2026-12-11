@@ -3,7 +3,7 @@ import { BlueprintGrid } from "./BlueprintGrid";
 
 export const ClosingCTA = () => {
   return (
-    <section className="relative overflow-hidden" style={{ backgroundColor: "#C9A84C" }}>
+    <section className="relative overflow-hidden" style={{ backgroundColor: "#E6B840" }}>
       <BlueprintGrid color="#1A1A2E" opacity={0.12} size={48} />
       <div className="container mx-auto px-6 lg:px-12 py-24 lg:py-36 relative z-10">
         <div className="max-w-3xl mx-auto text-center">
@@ -37,7 +37,7 @@ export const ClosingCTA = () => {
               asChild
               size="lg"
               className="rounded-none h-auto px-8 py-4 text-base"
-              style={{ backgroundColor: "#1A1A2E", color: "#C9A84C", border: "2px solid #1A1A2E" }}
+              style={{ backgroundColor: "#1A1A2E", color: "#E6B840", border: "2px solid #1A1A2E" }}
             >
               <a href="https://checklist.drromulusmba.com/" target="_blank" rel="noopener noreferrer">
                 Get the Checklist

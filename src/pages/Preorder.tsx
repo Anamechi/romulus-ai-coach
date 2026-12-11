@@ -30,7 +30,7 @@ const Preorder = () => {
           className="absolute inset-0 opacity-[0.08]"
           style={{
             backgroundImage:
-              "linear-gradient(#C9A84C 1px, transparent 1px), linear-gradient(90deg, #C9A84C 1px, transparent 1px)",
+              "linear-gradient(#E6B840 1px, transparent 1px), linear-gradient(90deg, #E6B840 1px, transparent 1px)",
             backgroundSize: "48px 48px",
           }}
           aria-hidden="true"
@@ -40,7 +40,7 @@ const Preorder = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -51,7 +51,7 @@ const Preorder = () => {
             <p
               className="uppercase mb-6"
               style={{
-                color: "#C9A84C",
+                color: "#E6B840",
                 fontFamily: "Georgia, serif",
                 letterSpacing: "0.3em",
                 fontSize: "0.75rem",
@@ -69,7 +69,7 @@ const Preorder = () => {
               }}
             >
               The book that installs the infrastructure your business actually needs
-              <span style={{ color: "#C9A84C" }}>.</span>
+              <span style={{ color: "#E6B840" }}>.</span>
             </h1>
             <p
               className="mb-10 leading-relaxed mx-auto"
@@ -93,17 +93,17 @@ const Preorder = () => {
 
               className="inline-flex items-center gap-2 px-8 py-4 text-lg font-medium transition-colors"
               style={{
-                backgroundColor: "#C9A84C",
+                backgroundColor: "#E6B840",
                 color: "#1A1A2E",
-                border: "2px solid #C9A84C",
+                border: "2px solid #E6B840",
                 fontFamily: "Georgia, serif",
               }}
               onMouseEnter={(e) => {
                 e.currentTarget.style.backgroundColor = "transparent";
-                e.currentTarget.style.color = "#C9A84C";
+                e.currentTarget.style.color = "#E6B840";
               }}
               onMouseLeave={(e) => {
-                e.currentTarget.style.backgroundColor = "#C9A84C";
+                e.currentTarget.style.backgroundColor = "#E6B840";
                 e.currentTarget.style.color = "#1A1A2E";
               }}
             >
@@ -128,7 +128,7 @@ const Preorder = () => {
               <p
                 className="uppercase mb-4"
                 style={{
-                  color: "#C9A84C",
+                  color: "#E6B840",
                   fontFamily: "Georgia, serif",
                   letterSpacing: "0.3em",
                   fontSize: "0.75rem",
@@ -145,7 +145,7 @@ const Preorder = () => {
                 }}
               >
                 Structure first. Revenue second. Scale last.
-                <span style={{ color: "#C9A84C" }}>.</span>
+                <span style={{ color: "#E6B840" }}>.</span>
               </h2>
               <div className="space-y-4" style={{ fontFamily: "Georgia, serif", color: "#1A1A2E" }}>
                 <p className="leading-relaxed">
@@ -162,19 +162,19 @@ const Preorder = () => {
               <div className="mt-8 pt-8 border-t" style={{ borderColor: "rgba(26,26,46,0.12)" }}>
                 <dl className="grid grid-cols-2 gap-4 text-sm" style={{ fontFamily: "Georgia, serif" }}>
                   <div>
-                    <dt className="uppercase mb-1" style={{ color: "#C9A84C", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Author</dt>
+                    <dt className="uppercase mb-1" style={{ color: "#E6B840", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Author</dt>
                     <dd style={{ color: "#1A1A2E" }}>Dr. Deanna Romulus, MBA</dd>
                   </div>
                   <div>
-                    <dt className="uppercase mb-1" style={{ color: "#C9A84C", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Availability</dt>
+                    <dt className="uppercase mb-1" style={{ color: "#E6B840", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Availability</dt>
                     <dd style={{ color: "#1A1A2E" }}>Available now</dd>
                   </div>
                   <div>
-                    <dt className="uppercase mb-1" style={{ color: "#C9A84C", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Format</dt>
+                    <dt className="uppercase mb-1" style={{ color: "#E6B840", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Format</dt>
                     <dd style={{ color: "#1A1A2E" }}>Hardcover & Digital</dd>
                   </div>
                   <div>
-                    <dt className="uppercase mb-1" style={{ color: "#C9A84C", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Framework</dt>
+                    <dt className="uppercase mb-1" style={{ color: "#E6B840", letterSpacing: "0.2em", fontSize: "0.7rem" }}>Framework</dt>
                     <dd style={{ color: "#1A1A2E" }}>DDS Methodology</dd>
                   </div>
                 </dl>
@@ -193,7 +193,7 @@ const Preorder = () => {
       </section>
 
       {/* CTA */}
-      <section className="relative overflow-hidden" style={{ backgroundColor: "#C9A84C" }}>
+      <section className="relative overflow-hidden" style={{ backgroundColor: "#E6B840" }}>
         <div
           className="absolute inset-0 opacity-[0.08]"
           style={{
@@ -238,7 +238,7 @@ const Preorder = () => {
             className="inline-flex items-center gap-2 px-8 py-4 text-lg font-medium transition-colors"
             style={{
               backgroundColor: "#1A1A2E",
-              color: "#C9A84C",
+              color: "#E6B840",
               border: "2px solid #1A1A2E",
               fontFamily: "Georgia, serif",
             }}
@@ -248,7 +248,7 @@ const Preorder = () => {
             }}
             onMouseLeave={(e) => {
               e.currentTarget.style.backgroundColor = "#1A1A2E";
-              e.currentTarget.style.color = "#C9A84C";
+              e.currentTarget.style.color = "#E6B840";
             }}
           >
             Order the Book

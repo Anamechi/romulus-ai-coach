@@ -1,5 +1,5 @@
 import { Layout } from "@/components/layout/Layout";
-import { EditorialHero } from "@/components/home/editorial/EditorialHero";
+import { MetallicHero } from "@/components/home/editorial/MetallicHero";
 import { AuthoritySection } from "@/components/home/editorial/AuthoritySection";
 import { MethodSection } from "@/components/home/editorial/MethodSection";
 import { BookSection } from "@/components/home/editorial/BookSection";
@@ -120,7 +120,7 @@ const Index = () => {
       <Helmet>
         <script type="application/ld+json">{JSON.stringify(homepageSchema)}</script>
       </Helmet>
-      <EditorialHero />
+      <MetallicHero />
       <AuthoritySection />
       <MethodSection />
       <BookSection />

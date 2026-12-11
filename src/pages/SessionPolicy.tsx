@@ -11,10 +11,10 @@ export default function SessionPolicy() {
 
       <div className="min-h-screen bg-[#F5F5F0]">
         {/* Header */}
-        <header className="bg-[#1A1A2E] border-b-4 border-[#C9A84C]">
+        <header className="bg-[#1A1A2E] border-b-4 border-[#E6B840]">
           <div className="max-w-[760px] mx-auto px-6 py-10 text-left">
             <div
-              className="text-[#C9A84C] text-xs font-bold"
+              className="text-[#E6B840] text-xs font-bold"
               style={{ fontFamily: "Georgia, serif", letterSpacing: "0.18em", textTransform: "uppercase" }}
             >
               DrRomulusMBA · Anamechi Marketing
@@ -44,7 +44,7 @@ export default function SessionPolicy() {
           }}
         >
           <div
-            className="text-[#C9A84C] text-xs font-bold mb-4"
+            className="text-[#E6B840] text-xs font-bold mb-4"
             style={{ letterSpacing: "0.18em", textTransform: "uppercase" }}
           >
             Revenue Architecture Session
@@ -96,7 +96,7 @@ export default function SessionPolicy() {
             <section
               key={section.title}
               className="bg-[#F5F5F0] mb-6 py-5 pl-6 pr-4"
-              style={{ borderLeft: "3px solid #C9A84C" }}
+              style={{ borderLeft: "3px solid #E6B840" }}
             >
               <h2
                 className="mb-2"
@@ -116,10 +116,10 @@ export default function SessionPolicy() {
           {/* Guarantee callout */}
           <section
             className="bg-white mt-10 mb-10 py-7 pl-7 pr-6"
-            style={{ borderLeft: "5px solid #C9A84C" }}
+            style={{ borderLeft: "5px solid #E6B840" }}
           >
             <div
-              className="text-[#C9A84C] text-xs font-bold mb-3"
+              className="text-[#E6B840] text-xs font-bold mb-3"
               style={{ letterSpacing: "0.18em", textTransform: "uppercase" }}
             >
               My Guarantee To You
