@@ -306,7 +306,7 @@ export function PersonSchema() {
       {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Doctorate",
-        "name": "Doctor of Education (Ed.D.) in Educational Leadership"
+        "name": "Doctor of Education (EdD) in Educational Leadership"
       },
       {
         "@type": "EducationalOccupationalCredential",

@@ -29,7 +29,7 @@ export const EditorialHero = () => {
             className="text-accent uppercase mb-8"
             style={{ letterSpacing: "0.3em", fontSize: "0.75rem" }}
           >
-            Dr. Deanna Romulus, Ed.D., MBA
+            Dr. Deanna Romulus, EdD, MBA
           </p>
           <h1
             className="text-primary font-normal leading-[1.05] mb-8"
@@ -48,7 +48,7 @@ export const EditorialHero = () => {
             Systems Before Scale<span className="text-accent">™</span>
           </p>
           <p className="speakable-summary text-primary/80 text-lg lg:text-xl leading-relaxed mb-12 max-w-xl">
-            Dr. Deanna Romulus, Ed.D., MBA, works with service-based business owners to build
+            Dr. Deanna Romulus, EdD, MBA, works with service-based business owners to build
             structural businesses that generate consistent, predictable revenue through
             the DDS Framework: Diagnose, Design, Scale.
           </p>
