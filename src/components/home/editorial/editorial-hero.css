@@ -35,6 +35,10 @@
   padding-inline-end: 0.06em;
 }
 
+.editorial-hero__name span:last-child {
+  font-size: 0.94em;
+}
+
 .editorial-hero__given-name {
   color: #896728;
 }
@@ -44,7 +48,7 @@
   right: 0;
   bottom: 0;
   display: block;
-  width: 91%;
+  width: 80%;
   aspect-ratio: 1672 / 941;
 }
 
@@ -132,6 +136,10 @@
 
   .editorial-hero__name {
     font-size: clamp(3.15rem, 16.3vw, 6.3rem);
+  }
+
+  .editorial-hero__name span:last-child {
+    font-size: inherit;
   }
 
   .editorial-hero__photo {
