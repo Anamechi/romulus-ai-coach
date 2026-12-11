@@ -1,82 +1,56 @@
+import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
-import heroBackground from "@/assets/hero-architecture.png";
-import { BlueprintGrid, RegistrationMarks } from "./BlueprintGrid";
+import navyEditorial from "@/assets/dr-romulus-navy-editorial.webp";
+import navyAvatar from "@/assets/dr-romulus-navy-avatar-portrait.webp";
+import "./editorial-hero.css";
 
-export const EditorialHero = () => {
-  return (
-    <section className="relative overflow-hidden bg-background">
-      {/* Subtle blueprint grid across the full hero */}
-      <BlueprintGrid opacity={0.05} size={48} />
+export const EditorialHero = () => (
+  <section className="editorial-hero">
+    <div className="editorial-hero__inner">
+      <div className="editorial-hero__stage">
+        <h1 className="editorial-hero__name" aria-label="Dr. Deanna Romulus">
+          <span className="editorial-hero__given-name" aria-hidden="true">Deanna</span>
+          <span aria-hidden="true">Romulus</span>
+        </h1>
+        <picture className="editorial-hero__photo editorial-hero__photo--field">
+          <source media="(max-width: 639px)" srcSet={navyAvatar} width={760} height={1013} />
+          <img
+            src={navyEditorial}
+            width={1440}
+            height={810}
+            alt="Dr. Deanna Romulus in a navy suit and cream blouse"
+            fetchPriority="high"
+          />
+        </picture>
+        <picture className="editorial-hero__photo editorial-hero__photo--overlap" aria-hidden="true">
+          <source media="(max-width: 639px)" srcSet={navyAvatar} />
+          <img src={navyEditorial} width={1440} height={810} alt="" />
+        </picture>
+      </div>
 
-      {/* Architectural background image — anchored right on tablet+ */}
-      <div
-        aria-hidden="true"
-        className="hidden sm:block absolute inset-y-0 right-0 w-[55%] lg:w-[55%] bg-no-repeat bg-right bg-cover opacity-90"
-        style={{ backgroundImage: `url(${heroBackground})` }}
-      />
-      {/* Cream fade from left to guarantee text contrast at every breakpoint */}
-      <div
-        aria-hidden="true"
-        className="hidden sm:block absolute inset-0 bg-gradient-to-r from-background via-background/95 sm:via-background/85 lg:via-background/70 to-transparent"
-      />
-
-      {/* Gold corner registration marks */}
-      <RegistrationMarks inset={24} />
-
-      <div className="relative z-10 container mx-auto px-6 lg:px-12 py-20 lg:py-32">
-        <div className="max-w-2xl">
-          <p
-            className="text-accent uppercase mb-8"
-            style={{ letterSpacing: "0.3em", fontSize: "0.75rem" }}
-          >
-            Dr. Deanna Romulus, Ed.D., MBA
+      <div className="editorial-hero__intro">
+        <div>
+          <p className="editorial-hero__eyebrow">Dr. Deanna Romulus, Ed.D., MBA</p>
+          <h2 className="editorial-hero__headline">Systems Before Scale™</h2>
+          <p className="editorial-hero__role">Business systems strategist for service business owners</p>
+        </div>
+        <div className="editorial-hero__summary">
+          <p className="speakable-summary">
+            Dr. Deanna Romulus works with service business owners to build systems for consistent,
+            predictable revenue through the DDS Framework™ of Diagnose, Design, and Scale.
           </p>
-          <h1
-            className="text-primary font-normal leading-[1.05] mb-8"
-            style={{ fontSize: "clamp(3.5rem, 8vw, 6rem)", letterSpacing: "-0.01em" }}
-          >
-            Dr<span className="text-accent">.</span> Romulus
-            <span className="block text-primary/80 mt-4" style={{ fontSize: "clamp(1.25rem, 2.2vw, 1.75rem)", letterSpacing: "0.01em" }}>
-              Business Systems Strategist for Service-Based Business Owners
-            </span>
-          </h1>
-          <div className="h-px bg-accent w-3/5 mb-8" aria-hidden="true" />
-          <p
-            className="text-primary uppercase mb-8"
-            style={{ letterSpacing: "0.3em", fontSize: "0.875rem" }}
-          >
-            Systems Before Scale<span className="text-accent">™</span>
-          </p>
-          <p className="speakable-summary text-primary/80 text-lg lg:text-xl leading-relaxed mb-12 max-w-xl">
-            Dr. Deanna Romulus, Ed.D., MBA, works with service-based business owners to build
-            structural businesses that generate consistent, predictable revenue through
-            the DDS Framework: Diagnose, Design, Scale.
-          </p>
-          <div className="flex flex-col sm:flex-row gap-4">
-            <Button
-              asChild
-              size="lg"
-              className="rounded-none h-auto px-8 py-4 text-base"
-            >
-              <a
-                href="https://checklist.drromulusmba.com/"
-                target="_blank"
-                rel="noopener noreferrer"
-              >
+          <div className="editorial-hero__actions">
+            <Button asChild size="lg" className="rounded-none">
+              <Link to="/revenue-architecture-session">Work With Me</Link>
+            </Button>
+            <Button asChild variant="outline" size="lg" className="rounded-none">
+              <a href="https://checklist.drromulusmba.com/" target="_blank" rel="noopener noreferrer">
                 Get the Checklist
               </a>
-            </Button>
-            <Button
-              asChild
-              variant="outline"
-              size="lg"
-              className="rounded-none h-auto px-8 py-4 text-base"
-            >
-              <a href="/revenue-architecture-session">Work With Me</a>
             </Button>
           </div>
         </div>
       </div>
-    </section>
-  );
-};
+    </div>
+  </section>
+);
