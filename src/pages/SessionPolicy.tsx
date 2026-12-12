@@ -64,7 +64,7 @@ export default function SessionPolicy() {
           </h1>
 
           <p className="mb-10">
-            Your session is reserved and confirmed when payment is complete. Because I take only 4 to 6 sessions a month and prepare for each one personally, your booking holds a specific place on my calendar. This policy protects that for both of us.
+            Your session is reserved and confirmed when payment is complete. Because I take only six sessions a month and prepare for each one personally, your booking holds a specific place on my calendar. This policy protects that for both of us.
           </p>
 
           {[
