@@ -36,7 +36,7 @@ const homepageSchema = {
       "name": "Dr. Deanna Romulus",
       "url": "https://drromulusmba.com",
       "jobTitle": "AI-Ready Business Systems Strategist",
-      "image": "https://assets.cdn.filesafe.space/FbsFen3DXEum7iMgKC4B/media/69fcc5bffb9074ae035393df.png",
+      "image": "https://drromulusmba.com/dr-deanna-romulus.jpg",
       "description": "Dr. Deanna Romulus works with service-based business owners to build automated revenue systems that generate predictable income.",
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "EdD" },

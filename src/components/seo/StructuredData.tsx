@@ -292,7 +292,7 @@ export function PersonSchema() {
     ],
     "description": "Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant with expertise in business structure, financial decision-making, adult learning, and scalable systems.",
     "url": `${BASE_URL}/about`,
-    "image": `${BASE_URL}/dr-romulus.jpg`,
+    "image": `${BASE_URL}/dr-deanna-romulus.jpg`,
     "knowsAbout": [
       "Business Strategy",
       "Automation Systems",

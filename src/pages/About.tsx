@@ -4,6 +4,7 @@ import { Link } from "react-router-dom";
 import { ArrowRight, Building, CheckCircle, GraduationCap, Heart, Lightbulb, Target, Users } from "lucide-react";
 import { ChecklistCTA } from "@/components/content/ChecklistCTA";
 import drRomulusPhoto from "@/assets/dr-deanna-about-2026.webp";
+import speakingPhoto from "@/assets/dr-deanna-navy-speaking.webp";
 import { SEOHead } from "@/components/seo/SEOHead";
 import { PersonSchema, BreadcrumbSchema } from "@/components/seo/StructuredData";
 
@@ -18,7 +19,7 @@ const personSchema = {
     "Systems Architect"
   ],
   "description": "Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant with expertise in business structure, financial decision-making, adult learning, and scalable systems.",
-  "image": "https://drromulusmba.com/dr-romulus.jpg",
+  "image": "https://drromulusmba.com/dr-deanna-romulus.jpg",
   "knowsAbout": [
     "Business Strategy",
     "Automation Systems",
@@ -230,6 +231,15 @@ export default function About() {
                 </p>
               </div>
               
+              <div className="space-y-6">
+              <img
+                src={speakingPhoto}
+                alt="Dr. Deanna Romulus, EdD, MBA, teaching in a navy suit"
+                width={1500}
+                height={2000}
+                loading="lazy"
+                className="w-full aspect-[4/5] object-cover object-top rounded-2xl border border-border"
+              />
               <div className="bg-muted/50 rounded-2xl p-8 border border-border">
                 <blockquote className="font-display text-xl text-foreground italic mb-4">
                   "When people understand the system, they can navigate it, and win, on their own terms."
@@ -237,6 +247,7 @@ export default function About() {
                 <cite className="font-body text-sm text-gold not-italic">
                   Dr. Deanna Romulus
                 </cite>
+              </div>
               </div>
             </div>
           </div>

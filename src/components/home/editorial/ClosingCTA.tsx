@@ -1,12 +1,25 @@
 import { Button } from "@/components/ui/button";
 import { BlueprintGrid } from "./BlueprintGrid";
+import workWithMeImage from "@/assets/dr-deanna-navy-suit-standing.webp";
 
 export const ClosingCTA = () => {
   return (
     <section className="relative overflow-hidden" style={{ backgroundColor: "#E6B840" }}>
       <BlueprintGrid color="#1A1A2E" opacity={0.12} size={48} />
       <div className="container mx-auto px-6 lg:px-12 py-24 lg:py-36 relative z-10">
-        <div className="max-w-3xl mx-auto text-center">
+        <div className="grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center max-w-6xl mx-auto">
+        <div className="w-full max-w-md mx-auto lg:max-w-none">
+          <img
+            src={workWithMeImage}
+            alt="Dr. Deanna Romulus, EdD, MBA, standing in her office in a navy suit"
+            width={1200}
+            height={1800}
+            loading="lazy"
+            className="w-full aspect-[4/5] lg:aspect-[2/3] object-cover object-top"
+            style={{ border: "2px solid #1A1A2E" }}
+          />
+        </div>
+        <div className="max-w-3xl mx-auto text-center lg:text-left">
           <p
             className="uppercase mb-6"
             style={{
@@ -18,7 +31,7 @@ export const ClosingCTA = () => {
             Next Step
           </p>
           <div
-            className="h-px w-16 mx-auto mb-10"
+            className="h-px w-16 mx-auto lg:mx-0 mb-10"
             style={{ backgroundColor: "#1A1A2E" }}
             aria-hidden="true"
           />
@@ -32,7 +45,7 @@ export const ClosingCTA = () => {
           >
             If your business feels harder than it should, it is not you. It is the structure<span style={{ color: "#1A1A2E" }}>.</span>
           </h2>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center lg:justify-start">
             <Button
               asChild
               size="lg"
@@ -52,6 +65,7 @@ export const ClosingCTA = () => {
               <a href="/revenue-architecture-session">Work With Me</a>
             </Button>
           </div>
+        </div>
         </div>
       </div>
     </section>
