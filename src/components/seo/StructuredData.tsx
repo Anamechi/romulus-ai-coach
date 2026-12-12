@@ -12,11 +12,11 @@ export function OrganizationSchema() {
     "name": SITE_NAME,
     "url": BASE_URL,
     "logo": `https://assets.cdn.filesafe.space/FbsFen3DXEum7iMgKC4B/media/69fcc5bffb9074ae035393df.png`,
-    "description": "Business consulting and MBA coaching services by Dr. Deanna Romulus",
+    "description": "Revenue Architecture: business strategy and systems that make revenue predictable for service-based business owners, by Dr. Deanna Romulus",
     "founder": {
       "@type": "Person",
       "name": "Dr. Deanna Romulus",
-      "jobTitle": "Business Consultant & MBA Coach"
+      "jobTitle": "Business Strategist and Systems Builder"
     },
     "sameAs": [
       "https://www.linkedin.com/in/deannaromulusmba/"
@@ -43,7 +43,7 @@ export function WebSiteSchema() {
     "@id": `${BASE_URL}/#website`,
     "name": SITE_NAME,
     "url": BASE_URL,
-    "description": "Transform your business with expert MBA coaching and consulting services",
+    "description": "Business strategy, systems, and Revenue Architecture that make revenue predictable for service-based business owners",
     "publisher": {
       "@type": "Organization",
       "@id": `${BASE_URL}/#organization`,
@@ -286,21 +286,23 @@ export function PersonSchema() {
     "name": "Dr. Deanna Romulus, MBA",
     "jobTitle": [
       "Business Strategist",
-      "Educator",
-      "Automation Consultant",
-      "Systems Architect"
+      "Systems Builder",
+      "Revenue Architect",
+      "Certified AI Consultant"
     ],
-    "description": "Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant with expertise in business structure, financial decision-making, adult learning, and scalable systems.",
+    "description": "Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems builder who helps service-based business owners make revenue predictable through Revenue Architecture.",
     "url": `${BASE_URL}/about`,
     "image": `${BASE_URL}/dr-deanna-romulus.jpg`,
     "knowsAbout": [
-      "Business Strategy",
-      "Automation Systems",
-      "Financial Self-Efficacy",
-      "Adult Learning",
-      "Entrepreneurship",
-      "Operational Efficiency",
-      "Business Fundability"
+      "Revenue Architecture",
+      "Predictable revenue for service business owners",
+      "Business strategy",
+      "Business systems",
+      "Lead generation systems",
+      "Sales systems",
+      "Client retention systems",
+      "Business automation",
+      "AI implementation for service businesses"
     ],
     "hasCredential": [
       {
@@ -311,7 +313,7 @@ export function PersonSchema() {
       {
         "@type": "EducationalOccupationalCredential",
         "credentialCategory": "Master's Degree",
-        "name": "International Master of Business Administration (MBA), Finance"
+        "name": "International Master of Business Administration (MBA)"
       },
       {
         "@type": "EducationalOccupationalCredential",
@@ -341,7 +343,7 @@ export function PersonSchema() {
         "@type": "Country",
         "name": "United States"
       },
-      "description": "Helping entrepreneurs build structured, credible, and scalable businesses through strategy, automation, and coaching"
+      "description": "Business strategy and systems that make revenue predictable for service-based business owners"
     },
     "sameAs": [
       "https://www.instagram.com/dr.romulusmba/",

@@ -35,9 +35,9 @@ const homepageSchema = {
       "@id": "https://drromulusmba.com/#person",
       "name": "Dr. Deanna Romulus",
       "url": "https://drromulusmba.com",
-      "jobTitle": "AI-Ready Business Systems Strategist",
+      "jobTitle": "Business Strategist and Systems Builder",
       "image": "https://drromulusmba.com/dr-deanna-romulus.jpg",
-      "description": "Dr. Deanna Romulus works with service-based business owners to build automated revenue systems that generate predictable income.",
+      "description": "Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems builder who helps service-based business owners make revenue predictable through Revenue Architecture.",
       "hasCredential": [
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "EdD" },
         { "@type": "EducationalOccupationalCredential", "credentialCategory": "degree", "name": "MBA" }
@@ -46,8 +46,8 @@ const homepageSchema = {
         "Business systems strategy",
         "Revenue architecture",
         "Service business automation",
-        "AI-ready operations",
-        "Cash flow design",
+        "Predictable revenue for service business owners",
+        "Business strategy",
         "Offer architecture"
       ],
       "sameAs": [
@@ -86,7 +86,7 @@ const homepageSchema = {
       "@type": "WebPage",
       "@id": "https://drromulusmba.com/#webpage",
       "url": "https://drromulusmba.com/",
-      "name": "Dr. Deanna Romulus | AI-Ready Business Systems Strategist",
+      "name": "Dr. Deanna Romulus | Business Strategist and Revenue Architecture for Service Business Owners",
       "isPartOf": { "@id": "https://drromulusmba.com/#website" },
       "about": { "@id": "https://drromulusmba.com/#person" },
       "speakable": {

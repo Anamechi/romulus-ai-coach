@@ -13,20 +13,22 @@ const personSchema = {
   "name": "Dr. Deanna Romulus, MBA",
   "jobTitle": [
     "Business Strategist",
-    "Educator",
-    "Automation Consultant",
-    "Systems Architect"
+    "Systems Builder",
+    "Revenue Architect",
+    "Certified AI Consultant"
   ],
-  "description": "Dr. Deanna Romulus, MBA is a business strategist, educator, and automation consultant with expertise in business structure, financial decision-making, adult learning, and scalable systems.",
+  "description": "Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems builder who helps service-based business owners make revenue predictable through Revenue Architecture.",
   "image": "https://drromulusmba.com/dr-deanna-romulus.jpg",
   "knowsAbout": [
-    "Business Strategy",
-    "Automation Systems",
-    "Financial Self-Efficacy",
-    "Adult Learning",
-    "Entrepreneurship",
-    "Operational Efficiency",
-    "Business Fundability"
+    "Revenue Architecture",
+    "Predictable revenue for service business owners",
+    "Business strategy",
+    "Business systems",
+    "Lead generation systems",
+    "Sales systems",
+    "Client retention systems",
+    "Business automation",
+    "AI implementation for service businesses"
   ],
   "hasCredential": [
     {
@@ -37,7 +39,7 @@ const personSchema = {
     {
       "@type": "EducationalOccupationalCredential",
       "credentialCategory": "Master's Degree",
-      "name": "International Master of Business Administration (MBA), Finance"
+      "name": "International Master of Business Administration (MBA)"
     },
     {
       "@type": "EducationalOccupationalCredential",
@@ -95,7 +97,7 @@ const values = [
   {
     icon: Users,
     title: "Trust-First Education",
-    description: "Teaching entrepreneurs how to understand systems, so they can navigate them and win on their own terms.",
+    description: "Teaching business owners how to understand systems, so they can navigate them and win on their own terms.",
   },
 ];
 
@@ -103,7 +105,7 @@ export default function About() {
   return (
     <Layout>
       <SEOHead
-        title="About Dr. Deanna Romulus, EdD, MBA | Business Strategist & Educator"
+        title="About Dr. Deanna Romulus, EdD, MBA | Business Strategist & Systems Builder"
         description="Dr. Deanna Romulus, EdD, MBA, is a business strategist and systems architect for service-based business owners who want revenue they can predict."
         canonicalUrl="/about"
         ogType="website"
@@ -222,8 +224,7 @@ export default function About() {
                 </p>
                 <p className="font-body text-muted-foreground leading-relaxed mb-6">
                   Dr. Romulus's academic foundation (MBA, Doctorate in Educational Leadership) 
-                  combined with real-world experience as a financial advisor, consultant, and 
-                  systems builder, allows her to guide from both theory and practice.
+                  combined with real-world experience as a consultant and systems builder, allows her to guide from both theory and practice.
                 </p>
                 <p className="font-body text-foreground leading-relaxed">
                   The result: clarity that precedes action, so every step you take actually moves the needle.
