@@ -28,7 +28,7 @@ const DDSHeroSection = ({ onCTAClick }: Props) => (
       </Button>
 
       <div className="flex flex-wrap justify-center gap-x-6 gap-y-2 mt-8 text-sm" >
-        <span className="flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[hsl(var(--gold))]" /> Free workbook</span>
+        <span className="flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[hsl(var(--gold))]" /> Workbook, included</span>
         <span className="flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[hsl(var(--gold))]" /> Built for service-based business owners</span>
         <span className="flex items-center gap-1.5"><CheckCircle2 className="h-4 w-4 text-[hsl(var(--gold))]" /> Takes less than 5 minutes to understand</span>
       </div>
