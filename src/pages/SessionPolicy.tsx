@@ -70,7 +70,7 @@ export default function SessionPolicy() {
           {[
             {
               title: "Rescheduling",
-              body: "Reschedule for free with at least 48 hours notice, up to two times, using the link in your confirmation. I would rather you come when you can be fully present.",
+              body: "Reschedule at no charge with at least 48 hours notice, up to two times, using the link in your confirmation. I would rather you come when you can be fully present.",
             },
             {
               title: "Short notice and missed sessions",
