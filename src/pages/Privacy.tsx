@@ -103,7 +103,10 @@ const Privacy = () => {
               </p>
 
               <h2 className="font-display text-2xl font-bold text-primary mt-12 mb-4">Disclosure of Your Personal Data</h2>
-              
+              <p>
+                We do not sell or share your mobile number or text messaging consent with third parties for marketing purposes.
+              </p>
+
               <h3 className="font-display text-xl font-semibold text-primary mt-8 mb-3">Law enforcement</h3>
               <p>
                 Under certain circumstances, the Company may be required to disclose Your Personal Data if required to do so by law or in response to valid requests by public authorities (e.g. a court or a government agency).
